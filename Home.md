@@ -1,9 +1,9 @@
 # Nombre del proyecto GestHor
 
-## Descripción:
+## Descripción
  GestHor es un sistema de software diseñado para la gestión y elaboración de horarios docentes en instituciones educativas. El proyecto busca automatizar y optimizar el proceso de asignación académica, reemplazando métodos manuales o poco eficientes.
 
-## El sistema está dirigido a dos roles principales:
+### El sistema está dirigido a dos roles principales:
 * Administradores: Encargados de la gestión completa de horarios, docentes, aulas (salones) y planes educativos.__
 * Docentes: Usuarios que consultan sus horarios asignados e indican su disponibilidad horaria.
 
