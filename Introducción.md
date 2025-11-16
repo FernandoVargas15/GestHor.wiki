@@ -16,27 +16,71 @@ El proyecto se centra exclusivamente en la gestión de horarios docentes y dispo
 ## Tecnologías usadas
 El proyecto sigue una arquitectura cliente-servidor con una API REST.
 
-### Frontend:
+### Tecnologías de Frontend
+Las dependencias de producción son:
 
-* Librería: React
+* axios
 
-* Herramienta de Construcción: Vite
+* bcrypt
 
-* Enrutamiento: React Router DOM
+* exceljs
 
-* Cliente HTTP: Axios
+* jsonwebtoken
 
-* Exportación: jspdf y ExcelJS
+* jspdf
 
-### Backend:
+* jspdf-autotable
 
-* Framework: Express
+* prop-types
 
-* Autenticación: JSON Web Tokens (jsonwebtoken), bcrypt, Passport (incluyendo Google OAuth 2.0)
+* react
 
-* Servicios: Nodemailer (para envío de correos SMTP)
-### Base de Datos:
+* react-dom
 
-* Motor: PostgreSQL
+* react-icons
 
-* Driver: pg-promise
+* react-router-dom
+
+* xlsx
+
+### Entorno de desarrollo (Frontend):
+
+* vite
+
+* eslint
+
+### Tecnologías de Backend
+Las dependencias de producción son:
+
+* bcrypt
+
+* cors
+
+* dotenv
+
+* express
+
+* express-session
+
+* jsonwebtoken
+
+* multer
+
+* nodemailer
+
+* passport
+
+* passport-google-oauth20
+
+* pg
+
+* pg-promise
+
+* Entorno de desarrollo (Backend):
+
+* nodemon
+
+### Base de Datos y Servicios
+* Base de Datos: PostgreSQL
+
+* Servidor Web (para BD): Apache2 (para la interfaz de pgAdmin4)
