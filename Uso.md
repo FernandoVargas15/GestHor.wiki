@@ -1,15 +1,15 @@
 ## 4.1. Inicio de Sesión
 
-Pantalla inicial del sistema.  
+Pantalla inicial del sistema.
 Permite iniciar sesión mediante:
 
-- Correo institucional UNACH  
-- Contraseña personal  
+- Correo institucional UNACH
+- Contraseña personal
 - Inicio de sesión mediante Google (OAuth2)
 
-Incluye enlace: **¿Necesitas ayuda?**
+Incluye enlace: ¿Necesitas ayuda?
 
-![Inicio de sesión](../wiki-images/login.png)
+![Inicio de sesión](https://raw.githubusercontent.com/FernandoVargas15/GestHor/main/wiki-images/login.png)
 
 ---
 
@@ -19,12 +19,12 @@ El usuario puede enviar una solicitud al administrador si no puede acceder.
 
 Incluye:
 
-- Correo registrado  
-- Motivo de la solicitud  
-- Enviar  
-- Volver al inicio  
+- Correo registrado
+- Motivo de la solicitud
+- Enviar
+- Volver al inicio
 
-![Contactar Administrador](../wiki-images/contactar-admin.png)
+![Contactar Administrador](https://raw.githubusercontent.com/FernandoVargas15/GestHor/main/wiki-images/contactar-admin.png)
 
 ---
 
@@ -38,21 +38,21 @@ Pantalla para la gestión total del sistema.
 
 Resumen general:
 
-| Indicador | Descripción |
-|----------|-------------|
-| Total Docentes | Docentes registrados |
-| Carreras | Carreras creadas |
-| Salones | Total de salones |
-| Horarios Activos | Horarios asignados |
+Indicador | Descripción
+--------- | -----------
+Total Docentes | Docentes registrados
+Carreras | Carreras creadas
+Salones | Total de salones
+Horarios Activos | Horarios asignados
 
 Incluye:
 
-- Buscador  
-- Vista de horarios  
-- PDF/Excel  
-- Filtros  
+- Buscador
+- Vista de horarios
+- PDF/Excel
+- Filtros
 
-![Dashboard](../wiki-images/dashboard.png)
+![Dashboard](https://raw.githubusercontent.com/FernandoVargas15/GestHor/main/wiki-images/admin-dashboard.png)
 
 ---
 
@@ -60,13 +60,13 @@ Incluye:
 
 Permite:
 
-- Registrar docente  
-- Editar  
-- Eliminar  
-- Buscar  
-- Establecer tipo de contrato  
+- Registrar docente
+- Editar
+- Eliminar
+- Buscar
+- Establecer tipo de contrato
 
-![Docentes](../wiki-images/docentes.png)
+![Docentes](https://raw.githubusercontent.com/FernandoVargas15/GestHor/main/wiki-images/admin-docentes.png)
 
 ---
 
@@ -74,12 +74,12 @@ Permite:
 
 Permite:
 
-- Agregar  
-- Editar  
-- Eliminar  
-- Buscar  
+- Agregar
+- Editar
+- Eliminar
+- Buscar
 
-![Materias](../wiki-images/materias.png)
+![Materias](https://raw.githubusercontent.com/FernandoVargas15/GestHor/main/wiki-images/admin-materias.png)
 
 ---
 
@@ -87,11 +87,11 @@ Permite:
 
 Incluye:
 
-- Crear carrera  
-- Elegir semestres  
-- Asignar materias  
+- Crear carrera
+- Elegir semestres
+- Asignar materias
 
-![Planes](../wiki-images/planes.png)
+![Planes](https://raw.githubusercontent.com/FernandoVargas15/GestHor/main/wiki-images/admin-planes-estudio.png)
 
 ---
 
@@ -103,13 +103,13 @@ Lugar → Edificio → Salón
 
 Permite:
 
-- Registrar lugares  
-- Registrar edificios  
-- Registrar salones  
-- Filtrar  
-- Editar / eliminar  
+- Registrar lugares
+- Registrar edificios
+- Registrar salones
+- Filtrar
+- Editar / eliminar
 
-![Lugares](../wiki-images/lugares.png)
+![Lugares](https://raw.githubusercontent.com/FernandoVargas15/GestHor/main/wiki-images/admin-lugares.png)
 
 ---
 
@@ -117,14 +117,14 @@ Permite:
 
 Permite:
 
-- Seleccionar docente  
-- Filtrar por carrera/semestre  
-- Seleccionar materia  
-- Elegir día y horas  
-- Lugar → Edificio → Salón  
-- Validación de empalmes  
+- Seleccionar docente
+- Filtrar por carrera/semestre
+- Seleccionar materia
+- Elegir día y horas
+- Lugar → Edificio → Salón
+- Validación de empalmes
 
-![Horarios](../wiki-images/horarios.png)
+![Horarios](https://raw.githubusercontent.com/FernandoVargas15/GestHor/main/wiki-images/admin-horarios.png)
 
 ---
 
@@ -132,12 +132,12 @@ Permite:
 
 Permite:
 
-- Ver solicitudes  
-- Marcar atendida  
-- Generar credenciales  
-- Contactar docente  
+- Ver solicitudes
+- Marcar atendida
+- Generar credenciales
+- Contactar docente
 
-![Solicitudes](../wiki-images/solicitudes.png)
+![Solicitudes](https://raw.githubusercontent.com/FernandoVargas15/GestHor/main/wiki-images/admin-solicitudes.png)
 
 ---
 
@@ -145,10 +145,10 @@ Permite:
 
 Incluye:
 
-- Tipos de contrato  
-- Períodos académicos  
+- Tipos de contrato
+- Períodos académicos
 
-![Configuración](../wiki-images/configuracion.png)
+![Configuración](https://raw.githubusercontent.com/FernandoVargas15/GestHor/main/wiki-images/admin-configuracion.png)
 
 ---
 
@@ -160,11 +160,11 @@ Incluye:
 
 El profesor puede:
 
-- Ver horario  
-- Cambiar turno  
-- Exportar PDF/Excel  
+- Ver horario
+- Cambiar turno
+- Exportar PDF/Excel
 
-![Horario profesor](../wiki-images/prof-horario.png)
+![Horario profesor](https://raw.githubusercontent.com/FernandoVargas15/GestHor/main/wiki-images/prof-horario.png)
 
 ---
 
@@ -172,12 +172,12 @@ El profesor puede:
 
 Permite:
 
-- Buscar materia  
-- Agregar  
-- Ver materias asignadas  
-- Eliminar  
+- Buscar materia
+- Agregar
+- Ver materias asignadas
+- Eliminar
 
-![Mis materias profesor](../wiki-images/prof-mis-materias.png)
+![Mis materias profesor](https://raw.githubusercontent.com/FernandoVargas15/GestHor/main/wiki-images/prof-mis-materias.png)
 
 ---
 
@@ -185,35 +185,35 @@ Permite:
 
 El profesor puede:
 
-- Marcar horas disponibles  
-- Seleccionar todo / limpiar todo  
-- Establecer horas máximas por día  
-- Preferencia de turno  
-- Agregar comentarios  
+- Marcar horas disponibles
+- Seleccionar todo / limpiar todo
+- Establecer horas máximas por día
+- Preferencia de turno
+- Agregar comentarios
 
-![Disponibilidad profesor](../wiki-images/prof-disponibilidad.png)
+![Disponibilidad profesor](https://raw.githubusercontent.com/FernandoVargas15/GestHor/main/wiki-images/prof-disponibilidad.png)
 
 ---
 
 ## 4.5. Ejemplos de Uso
 
 ### Crear carrera
-1. Ir a Planes  
-2. Escribir nombre  
-3. Elegir semestres  
-4. Crear  
+1. Ir a Planes
+2. Escribir nombre
+3. Elegir semestres
+4. Crear
 
 ### Registrar docente
-1. Ir a Docentes  
-2. Llenar formulario  
-3. Guardar  
+1. Ir a Docentes
+2. Llenar formulario
+3. Guardar
 
 ### Asignar horario
-1. Seleccionar docente  
-2. Elegir materia  
-3. Seleccionar día/horas  
-4. Salón  
-5. Guardar  
+1. Seleccionar docente
+2. Elegir materia
+3. Seleccionar día/horas
+4. Salón
+5. Guardar
 
 ### Exportar horario
 
