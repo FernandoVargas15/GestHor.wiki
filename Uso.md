@@ -6,7 +6,6 @@ El sistema inicia con una pantalla donde el usuario debe autenticarse usando:
 - Contraseña personal  
 - Inicio de sesión con Google (OAuth2)
 
-Puedes insertar tu captura así:
 
 ```md
 ![Inicio de sesión](../wiki-images/login.png)
