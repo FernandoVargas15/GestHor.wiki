@@ -8,14 +8,18 @@ Este Wiki contiene toda la documentación técnica y funcional del sistema **Ges
 
 ---
 
-## Secciones principales
+## Secciones
 
-- Instalación  
-- Uso del sistema  
-- Arquitectura  
-- API / Endpoints  
-- Licencia  
-- Historial de cambios  
-- Recursos técnicos  
+01. Home  
+02. Introducción  
+03. Instalación  
+04. Uso  
+05. Arquitectura del Sistema  
+06. API Endpoints  
+07. Contribución  
+08. Pruebas  
+09. Historial Changelog  
+10. Licencia  
+11. Recursos Referencias 
 
 ---
