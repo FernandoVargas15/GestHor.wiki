@@ -11,7 +11,7 @@
 ** Primera fase terminada**. Funcionalidades futuras se implementarán posteriormente conforme se requieran.
 
 Enlaces rápidos
-Documentación de Avance (PDF): AVANCE7_EQUIPO_4.pdf
+Documentación de Avance (PDF):
 [AVANCE7_EQUIPO_4.pdf](https://github.com/user-attachments/files/23565052/AVANCE7_EQUIPO_4.pdf)
 
 (Se encuentra anexado en el repositorio)
