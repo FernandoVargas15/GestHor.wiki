@@ -39,7 +39,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Proyecto-GestHor-3b82f6?style=for-the-badge">
-  <img src="https://img.shields.io/badge/UNACH-Sistemas-yellow?style=for-the-badge">
+  <img src="https://img.shields.io/badge/UNACH-LIDTS-yellow?style=for-the-badge">
   <img src="https://img.shields.io/badge/Documentación-Activa-green?style=for-the-badge">
 </p>
 
