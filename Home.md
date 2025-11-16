@@ -1,21 +1,21 @@
-# <p align="center"> GestHor: Sistema de Gestión de Horarios</p>
-
 <p align="center">
-  <img src="https://media.giphy.com/media/j5hYiSBigZbXK/giphy.gif" width="200" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:0ea5e9&height=180&section=header&text=GestHor%20Wiki&fontSize=45&fontColor=ffffff" />
 </p>
+
+## Bienvenido
+
+Este Wiki contiene toda la documentación técnica y funcional del sistema **GestHor**, desarrollado para la gestión automatizada de horarios en la UNACH.
 
 ---
 
-## Contenido del Wiki
+## Secciones principales
 
-- Introducción  
 - Instalación  
 - Uso del sistema  
 - Arquitectura  
-- API  
+- API / Endpoints  
 - Licencia  
-- Recursos  
+- Historial de cambios  
+- Recursos técnicos  
 
 ---
-
-<p align="center"><b>Documentación oficial del proyecto GestHor.</b></p>
